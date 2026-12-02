@@ -1,0 +1,364 @@
+{
+  "scope": "Small deterministic-order API samples for optional features. No training or website input.",
+  "coordinate_query": "Central Vilnius WGS84 envelope 25.26,54.67,25.32,54.71 for ArcGIS. Not a municipal summary.",
+  "probes": [
+    {
+      "id": "judu_stops",
+      "url": "https://get.data.gov.lt/datasets/gov/sp/keleiviu_srautai/Stotele/:format/json?limit(20)",
+      "publisher": "SĮ Susisiekimo paslaugos via Valstybės duomenų agentūra",
+      "metadata": "https://data.gov.lt/datasets/3901/?resource_version=1503",
+      "licence": "CC BY 4.0",
+      "retrieved_at": "2026-12-02T14:27:51+00:00",
+      "use": "candidate only",
+      "status": "inspected",
+      "bytes": 14165,
+      "sha256": "3928443db0139b255fb457e5fb97a4f2a6b710412188542197b6f011ff4f652e",
+      "sample_rows": 20,
+      "sample_fields": [
+        "_type",
+        "_id",
+        "_revision",
+        "_base",
+        "keliones_stoteles_id",
+        "reiso_id",
+        "stoteles_seka",
+        "stoteles_id",
+        "pavadinimas",
+        "koord_id",
+        "geometrija_wkt",
+        "atvykimo_laikas",
+        "atvykimo_velavimas_s",
+        "isvykimo_laikas",
+        "isvykimo_velavimas_s",
+        "keliones_trukme_s",
+        "stovejimo_trukme_s",
+        "ilipusiu_sk",
+        "islipusiu_sk",
+        "keleiviu_sk",
+        "ilipusiu_sk_perskaiciuotas",
+        "islipusiu_sk_perskaiciuotas",
+        "keleiviu_sk_perskaiciuotas",
+        "transporto_sustojimas"
+      ],
+      "sample_missing": {
+        "_type": 0,
+        "_id": 0,
+        "_revision": 0,
+        "_base": 20,
+        "keliones_stoteles_id": 0,
+        "reiso_id": 0,
+        "stoteles_seka": 0,
+        "stoteles_id": 0,
+        "pavadinimas": 0,
+        "koord_id": 0,
+        "geometrija_wkt": 0,
+        "atvykimo_laikas": 0,
+        "atvykimo_velavimas_s": 0,
+        "isvykimo_laikas": 0,
+        "isvykimo_velavimas_s": 0,
+        "keliones_trukme_s": 0,
+        "stovejimo_trukme_s": 0,
+        "ilipusiu_sk": 0,
+        "islipusiu_sk": 0,
+        "keleiviu_sk": 0,
+        "ilipusiu_sk_perskaiciuotas": 0,
+        "islipusiu_sk_perskaiciuotas": 0,
+        "keleiviu_sk_perskaiciuotas": 0,
+        "transporto_sustojimas": 0
+      },
+      "sample_identical_attribute_rows": 0,
+      "sample_time_range": [
+        "2019-11-13T09:40:15",
+        "2020-01-29T00:02:00"
+      ],
+      "first_stop_geometry_as_supplied": "POINT (6072056 586085)",
+      "local_cache": "data/raw/context/judu_stops.json"
+    },
+    {
+      "id": "judu_journeys",
+      "url": "https://get.data.gov.lt/datasets/gov/sp/keleiviu_srautai/Kelione/:format/json?limit(20)",
+      "publisher": "SĮ Susisiekimo paslaugos via Valstybės duomenų agentūra",
+      "metadata": "https://data.gov.lt/datasets/3901/?resource_version=1503",
+      "licence": "CC BY 4.0",
+      "retrieved_at": "2026-12-02T14:27:51+00:00",
+      "use": "candidate only",
+      "status": "inspected",
+      "bytes": 9012,
+      "sha256": "a09ac04f2fa81f1594958b570ddf70fe71a328432e8d557314893a4df82c3a1d",
+      "sample_rows": 20,
+      "sample_fields": [
+        "_type",
+        "_id",
+        "_revision",
+        "_base",
+        "reiso_id",
+        "data",
+        "keliones_pradzia",
+        "keliones_pabaiga",
+        "pamainos_id",
+        "pamainos_pav",
+        "tvarkarascio_id",
+        "tvarkarascio_pav",
+        "stoteliu_sk",
+        "tp_id"
+      ],
+      "sample_missing": {
+        "_type": 0,
+        "_id": 0,
+        "_revision": 0,
+        "_base": 20,
+        "reiso_id": 0,
+        "data": 0,
+        "keliones_pradzia": 0,
+        "keliones_pabaiga": 0,
+        "pamainos_id": 0,
+        "pamainos_pav": 0,
+        "tvarkarascio_id": 0,
+        "tvarkarascio_pav": 0,
+        "stoteliu_sk": 0,
+        "tp_id": 0
+      },
+      "sample_identical_attribute_rows": 0,
+      "sample_time_range": [
+        "2019-11-28",
+        "2020-04-27"
+      ],
+      "local_cache": "data/raw/context/judu_journeys.json"
+    },
+    {
+      "id": "census_2021",
+      "url": "https://services-eu1.arcgis.com/rHAjZpbf6qHK8UCL/ArcGIS/rest/services/grid100/FeatureServer/0/query?where=1%3D1&geometry=25.26%2C54.67%2C25.32%2C54.71&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=GRID_ID%2CGYV_PAV%2CPOP&returnGeometry=true&outSR=4326&orderByFields=OBJECTID&resultRecordCount=20&f=json",
+      "publisher": "Lietuvos statistikos departamentas",
+      "metadata": "https://www.arcgis.com/sharing/rest/content/items/7431d9532fd1439c9fb54177fbd09edb?f=json",
+      "licence": "CC BY 4.0",
+      "retrieved_at": "2026-12-02T14:27:51+00:00",
+      "use": "candidate only",
+      "status": "inspected",
+      "bytes": 6511,
+      "sha256": "fc391e9c52eca56d168d72ab88e9e12574cbe741461e93c54423d38c14420bb1",
+      "sample_rows": 20,
+      "sample_fields": [
+        "GRID_ID",
+        "GYV_PAV",
+        "POP"
+      ],
+      "sample_missing": {
+        "GRID_ID": 0,
+        "GYV_PAV": 0,
+        "POP": 0
+      },
+      "sample_identical_attribute_rows": 0,
+      "returned_crs": {
+        "wkid": 4326,
+        "latestWkid": 4326
+      },
+      "sample_geom_present": 20,
+      "sample_vertex_bounds_lon_lat": [
+        25.2573714214275,
+        54.670709714617,
+        25.2605826904899,
+        54.6985889977178
+      ],
+      "local_cache": "data/raw/context/census_2021.json"
+    },
+    {
+      "id": "permits_all",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/infostatyba_duomenys/MapServer/0/query?where=1%3D1&geometry=25.26%2C54.67%2C25.32%2C54.71&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=object_id%2Cdokumento_reg_data%2Ciraso_data%2Cdok_statusas%2Cdok_tipo_kodas%2Cdokumento_kategorija&returnGeometry=true&outSR=4326&orderByFields=object_id&resultRecordCount=20&f=json",
+      "publisher": "Statybos sektoriaus vystymo agentūra / InfoStatyba",
+      "metadata": "https://data.gov.lt/datasets/3740/",
+      "licence": "Public map query. No explicit redistribution licence verified for this service.",
+      "retrieved_at": "2026-12-02T14:27:52+00:00",
+      "use": "candidate only",
+      "status": "inspected",
+      "bytes": 6235,
+      "sha256": "24820b3b5e3137a333a646bd89fd2af64ef5f91b232b929a6b5af69fde55fb3f",
+      "sample_rows": 20,
+      "sample_fields": [
+        "object_id",
+        "dokumento_reg_data",
+        "iraso_data",
+        "dok_statusas",
+        "dok_tipo_kodas",
+        "dokumento_kategorija"
+      ],
+      "sample_missing": {
+        "object_id": 0,
+        "dokumento_reg_data": 4,
+        "iraso_data": 5,
+        "dok_statusas": 4,
+        "dok_tipo_kodas": 4,
+        "dokumento_kategorija": 4
+      },
+      "sample_identical_attribute_rows": 0,
+      "returned_crs": {
+        "wkid": 4326,
+        "latestWkid": 4326
+      },
+      "sample_geom_present": 20,
+      "sample_vertex_bounds_lon_lat": [
+        25.25934676024205,
+        54.67206407962013,
+        25.31147771712688,
+        54.699952438598494
+      ],
+      "sample_document_categories": {
+        "(missing)": 4,
+        "Prašymas išduoti statybą leidžiantį dokumentą": 13,
+        "Leidimas nugriauti statinį (-ius)": 1,
+        "Prašymas pritarti projektiniams pasiūlymams": 1,
+        "Prašymas išduoti specialiuosius reikalavimus": 1
+      },
+      "sample_document_date_range": [
+        "2022-02-18",
+        "2026-09-29"
+      ]
+    },
+    {
+      "id": "permits_dated",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/infostatyba_duomenys/MapServer/0/query?where=dokumento_reg_data+IS+NOT+NULL&geometry=25.26%2C54.67%2C25.32%2C54.71&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=object_id%2Cdokumento_reg_data%2Ciraso_data%2Cdok_statusas%2Cdok_tipo_kodas%2Cdokumento_kategorija&returnGeometry=true&outSR=4326&orderByFields=object_id&resultRecordCount=20&f=json",
+      "publisher": "Statybos sektoriaus vystymo agentūra / InfoStatyba",
+      "metadata": "https://data.gov.lt/datasets/3740/",
+      "licence": "Public map query. No explicit redistribution licence verified for this service.",
+      "retrieved_at": "2026-12-02T14:27:52+00:00",
+      "use": "candidate only",
+      "status": "inspected",
+      "bytes": 6526,
+      "sha256": "40c89b409f7fd91bb2c52e7072969db043a04d985f49c18471a360da4c331f60",
+      "sample_rows": 20,
+      "sample_fields": [
+        "object_id",
+        "dokumento_reg_data",
+        "iraso_data",
+        "dok_statusas",
+        "dok_tipo_kodas",
+        "dokumento_kategorija"
+      ],
+      "sample_missing": {
+        "object_id": 0,
+        "dokumento_reg_data": 0,
+        "iraso_data": 2,
+        "dok_statusas": 0,
+        "dok_tipo_kodas": 0,
+        "dokumento_kategorija": 0
+      },
+      "sample_identical_attribute_rows": 0,
+      "returned_crs": {
+        "wkid": 4326,
+        "latestWkid": 4326
+      },
+      "sample_geom_present": 20,
+      "sample_vertex_bounds_lon_lat": [
+        25.26653132421625,
+        54.67206407962013,
+        25.31147771712688,
+        54.70181654495203
+      ],
+      "sample_document_categories": {
+        "Prašymas išduoti statybą leidžiantį dokumentą": 16,
+        "Leidimas nugriauti statinį (-ius)": 1,
+        "Prašymas pritarti projektiniams pasiūlymams": 2,
+        "Prašymas išduoti specialiuosius reikalavimus": 1
+      },
+      "sample_document_date_range": [
+        "2022-02-18",
+        "2026-09-29"
+      ]
+    },
+    {
+      "id": "permit_summary",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/infostatyba_duomenys/MapServer/0/query?geometry=25.26%2C54.67%2C25.32%2C54.71&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22object_id%22%2C+%22outStatisticFieldName%22%3A+%22all_rows%22%7D%2C+%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22dokumento_reg_data%22%2C+%22outStatisticFieldName%22%3A+%22dated_rows%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22dokumento_reg_data%22%2C+%22outStatisticFieldName%22%3A+%22min_doc%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22dokumento_reg_data%22%2C+%22outStatisticFieldName%22%3A+%22max_doc%22%7D%5D&f=json",
+      "publisher": "Statybos sektoriaus vystymo agentūra / InfoStatyba",
+      "metadata": "https://data.gov.lt/datasets/3740/",
+      "licence": "Public map query. No explicit redistribution licence verified for this service.",
+      "retrieved_at": "2026-12-02T14:27:53+00:00",
+      "use": "candidate only",
+      "status": "inspected",
+      "bytes": 557,
+      "sha256": "7f455e7cf9f1d9531f0108dedf3cfb91373b4512c8e81086f0c5b40c6517b4f5",
+      "coverage_in_query_envelope": {
+        "all_rows": 89435,
+        "dated_rows": 67999,
+        "min_doc": "2014-01-30",
+        "max_doc": "2026-11-30"
+      }
+    },
+    {
+      "id": "roads",
+      "url": "https://www.geoportal.lt/arcgis/rest/services/NZT/GRPK/MapServer/11/query?where=1%3D1&geometry=25.26%2C54.67%2C25.32%2C54.71&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=OBJECTID%2CGKODAS%2CKATEGOR%2CSuk_DATA%2CRed_DATA&returnGeometry=true&outSR=4326&orderByFields=OBJECTID&resultRecordCount=20&f=json",
+      "publisher": "GRPK / Lietuvos Respublikos aplinkos ministerija",
+      "metadata": "https://www.geoportal.lt/geoportal/atviri-duomenys",
+      "licence": "Viewer query only. CC BY 4.0 is explicit for the separate GRPK open subset.",
+      "retrieved_at": "2026-12-02T14:27:53+00:00",
+      "use": "candidate only",
+      "status": "inspected",
+      "bytes": 6884,
+      "sha256": "48e0a5aa081979ec9db1d79dbe3d83f9bfb26e911c58947bf1aa05459fcf2f1b",
+      "sample_rows": 20,
+      "sample_fields": [
+        "OBJECTID",
+        "GKODAS",
+        "KATEGOR",
+        "Suk_DATA",
+        "Red_DATA"
+      ],
+      "sample_missing": {
+        "OBJECTID": 0,
+        "GKODAS": 0,
+        "KATEGOR": 20,
+        "Suk_DATA": 0,
+        "Red_DATA": 0
+      },
+      "sample_identical_attribute_rows": 0,
+      "returned_crs": {
+        "wkid": 4326,
+        "latestWkid": 4326
+      },
+      "sample_geom_present": 20,
+      "sample_vertex_bounds_lon_lat": [
+        25.25754819968607,
+        54.67397875333725,
+        25.321485981482812,
+        54.71017164757701
+      ]
+    },
+    {
+      "id": "buildings",
+      "url": "https://www.geoportal.lt/arcgis/rest/services/NZT/GRPK/MapServer/22/query?where=1%3D1&geometry=25.26%2C54.67%2C25.32%2C54.71&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=OBJECTID%2CGKODAS%2CPASK%2CSuk_DATA%2CRed_DATA&returnGeometry=true&outSR=4326&orderByFields=OBJECTID&resultRecordCount=20&f=json",
+      "publisher": "GRPK / Lietuvos Respublikos aplinkos ministerija",
+      "metadata": "https://www.geoportal.lt/geoportal/atviri-duomenys",
+      "licence": "Viewer query only. CC BY 4.0 is explicit for the separate GRPK open subset.",
+      "retrieved_at": "2026-12-02T14:27:54+00:00",
+      "use": "candidate only",
+      "status": "inspected",
+      "bytes": 9187,
+      "sha256": "8c33d14c50c4599d92ff56e61c61379ee789e87d21746df0d9708b614bc613f2",
+      "sample_rows": 20,
+      "sample_fields": [
+        "OBJECTID",
+        "GKODAS",
+        "PASK",
+        "Suk_DATA",
+        "Red_DATA"
+      ],
+      "sample_missing": {
+        "OBJECTID": 0,
+        "GKODAS": 0,
+        "PASK": 3,
+        "Suk_DATA": 0,
+        "Red_DATA": 17
+      },
+      "sample_identical_attribute_rows": 0,
+      "returned_crs": {
+        "wkid": 4326,
+        "latestWkid": 4326
+      },
+      "sample_geom_present": 20,
+      "sample_vertex_bounds_lon_lat": [
+        25.282777687426414,
+        54.66994119025813,
+        25.312077531962686,
+        54.69495103948931
+      ]
+    }
+  ]
+}

@@ -1,0 +1,825 @@
+{
+ "generated_utc": "2026-12-02T17:02:54+00:00",
+ "note": "Raw downloads live in data/raw (gitignored). Register caches are redacted projections.",
+ "sources": [
+  {
+   "group": "geography",
+   "name": "districts",
+   "provider": "VĮ Registrų centras, Lietuvos Respublikos adresų registras",
+   "url": "https://get.data.gov.lt/datasets/gov/rc/ar/graseniunija/GraSeniunija?savivaldybe.sav_kodas=13&sort(sen_kodas)",
+   "catalogue": "https://data.gov.lt/datasets/1346/",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-02",
+   "rows": 21,
+   "schema": [
+    "_type",
+    "_id",
+    "_revision",
+    "_base",
+    "pavadinimas",
+    "sen_kodas",
+    "sen_plotas",
+    "sen_r",
+    "savivaldybe",
+    "formavimo_data",
+    "seniunijos"
+   ],
+   "sha256": "272e2145c9042c0db3feee026694bb644ae3c9f4cd58270cc5faca79947fce1d",
+   "use": "published (boundaries, grid frame, base map)"
+  },
+  {
+   "group": "geography",
+   "name": "municipality",
+   "provider": "VĮ Registrų centras, Lietuvos Respublikos adresų registras",
+   "url": "https://get.data.gov.lt/datasets/gov/rc/ar/grasavivaldybe/GraSavivaldybe?sav_kodas=13",
+   "catalogue": "https://data.gov.lt/datasets/1345/",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-02",
+   "rows": 1,
+   "schema": [
+    "_type",
+    "_id",
+    "_revision",
+    "_base",
+    "pavadinimas",
+    "sav_kodas",
+    "sav_plotas",
+    "sav_r",
+    "apskritis",
+    "formavimo_data",
+    "savivaldybes"
+   ],
+   "sha256": "e505a1b9b505f1772b44e18c5215935ce20e18c083bc04fd70bf3e8ebffb5b07",
+   "use": "published (boundaries, grid frame, base map)"
+  },
+  {
+   "group": "geography",
+   "name": "OpenStreetMap cartographic context",
+   "provider": "OpenStreetMap contributors via Geofabrik",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-261201.osm.pbf",
+   "catalogue": "https://download.geofabrik.de/europe/lithuania.html",
+   "licence": "ODbL 1.0",
+   "retrieved": "2026-12-02",
+   "rows": null,
+   "schema": null,
+   "sha256": "d8f8812aa9e0e5b52a1b68d8a4274052e6afeaaa6d7d1b3d80483d082571a8b5",
+   "use": "published (boundaries, grid frame, base map)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 140101",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-140101.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T15:57:32+00:00",
+   "data_timestamp": "2014-01-01T20:55:02Z",
+   "bytes": 41742418,
+   "sha256": "592ba2ff1c58101c138769d9ce143d0e7f2b139051832e291b4c9a0636ba6d1b",
+   "extract_sha256": "7d57163d8a644b40dabc00d50d1cce7fdcde9da76e1e88189f3d7dd6adcfa553",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 377,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 150101",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-150101.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T15:58:28+00:00",
+   "data_timestamp": "2015-01-01T21:22:01Z",
+   "bytes": 55785511,
+   "sha256": "fd1ad0007a3cb76bdb14d6f1346cae3aeb53d2028b62af320ff50500a0bf02dd",
+   "extract_sha256": "b0a48394b92a5542cce9e6bc9ff3c4afe1a7a054fafec13f872371690907ce6a",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 455,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 160101",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-160101.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T14:28:36+00:00",
+   "data_timestamp": "2016-01-01T20:14:02Z",
+   "bytes": 72088101,
+   "sha256": "ed4c0f962de93e74052af0df68ea34bf31ee52a59af00ccae0493d5463b4522d",
+   "extract_sha256": "71235a384040a6e470d37348d0abff83d0f3341102729adac695b0df10cd464b",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 506,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 170101",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-170101.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T16:00:03+00:00",
+   "data_timestamp": "2017-01-01T20:28:02Z",
+   "bytes": 84670694,
+   "sha256": "5d0f18b01dd37efbf6aa8d054cfaeaaeca5c2a39693e29acd2a16681e44d473f",
+   "extract_sha256": "62d47f465d6ebaef9391d062bb8b03380ba850d87b3f423b5a7727e8a1b63402",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 584,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 180101",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-180101.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T14:31:06+00:00",
+   "data_timestamp": "2018-01-01T21:43:02Z",
+   "bytes": 94701533,
+   "sha256": "cc995867cfb4f14acfafcd1de6bdfa63e9f2694604d23123e66a7629bcac0b54",
+   "extract_sha256": "fd1d3ad61b848dfea136905d8071281ceea72b96138fd186198aeefccb8c1ef0",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 645,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 190101",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-190101.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T16:04:43+00:00",
+   "data_timestamp": "2019-01-01T21:15:02Z",
+   "bytes": 109745375,
+   "sha256": "9aae982a80ea486d4b8e438798a5f9431af3bc53bb1886786a25f55f62663bea",
+   "extract_sha256": "6d8955d299a93771b2748258b5383295419d89c2a9cd5138a8415fa3b795f00f",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 687,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 200101",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-200101.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T14:33:23+00:00",
+   "data_timestamp": "2020-01-01",
+   "bytes": 123840134,
+   "sha256": "488412e9ab8ef6c455a08fdaac2450967644dd765cc4842f945b493a91e95098",
+   "extract_sha256": "255c3a60927746488f493d3d1743ffd3b049520bdf1b3041c0f6198d1e8f343c",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 742,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 210101",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-210101.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T16:07:31+00:00",
+   "data_timestamp": "2021-01-01T21:42:03Z",
+   "bytes": 141661986,
+   "sha256": "338551ff248607b8204edba43507e51088d42cbd6e145cea99d0939dbbb7c5a9",
+   "extract_sha256": "764cd7149265c1541ac1426747ebd6c1a7f782711086d97075f4142179cae4ec",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 763,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 220101",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-220101.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T16:10:15+00:00",
+   "data_timestamp": "2022-01-01T21:21:26Z",
+   "bytes": 159764535,
+   "sha256": "8bd718fd3f0ca395e174c64eaed2a32a9e3266e4d21241927254cda50734e1ae",
+   "extract_sha256": "bb16876e947e0c23dba0fdabd6d6a69228f8417102a0a6837403c1563707d7f4",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 793,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 230101",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-230101.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T16:13:46+00:00",
+   "data_timestamp": "2023-01-01T21:21:53Z",
+   "bytes": 175746014,
+   "sha256": "65548dcab9793dba0926b54c3f1ff70d0d9b8d47391cfae8fee1e607408ca059",
+   "extract_sha256": "3afe862a6f51a750a613d05565c3f7cdefa4123bb76646ab888b730d793443c3",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 832,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 240101",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-240101.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T16:17:13+00:00",
+   "data_timestamp": "2024-01-01T21:21:15Z",
+   "bytes": 190492597,
+   "sha256": "c7f1079453f6dfd4fa7eb5082143520ca48be0776f7ea0f359aa3335c4785217",
+   "extract_sha256": "afbca73ec30aa4611396fa3b16b902acb44f8b37e4da12c1555d71a8fc7c3667",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 808,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 250101",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-250101.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T16:21:08+00:00",
+   "data_timestamp": "2025-01-01T21:21:00Z",
+   "bytes": 205051390,
+   "sha256": "5910b6154db6268ca650e5cd3ac07be3c438976e135d55bb6b90ebb892a668e2",
+   "extract_sha256": "5a2daf5b0074877b89b6f9902638627f0ac8f00e049aa947708c9892a7d61e2a",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 824,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 260101",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-260101.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T16:24:47+00:00",
+   "data_timestamp": "2026-01-01T21:21:30Z",
+   "bytes": 216546786,
+   "sha256": "425ff855f1eb92ccb09616581d70a43537165fc61b05d65e616e06db5119fcfe",
+   "extract_sha256": "5eb042263a1101a977ff6b44a996b0d59687cc8379cf5e387eb8d8fdb0dc422f",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 865,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "history",
+   "name": "OpenStreetMap Lithuania extract 261201",
+   "provider": "Geofabrik GmbH / OpenStreetMap contributors",
+   "url": "https://download.geofabrik.de/europe/lithuania/lithuania-261201.osm.pbf",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "retrieved": "2026-12-02T14:27:50+00:00",
+   "data_timestamp": "2026-12-01T20:58:13Z",
+   "bytes": 224635107,
+   "sha256": "d8f8812aa9e0e5b52a1b68d8a4274052e6afeaaa6d7d1b3d80483d082571a8b5",
+   "extract_sha256": "7a0f5d228fe8c99cd8698a7bdf94e14f0b7bb893c75d646bebb413fa84ac5df1",
+   "schema": [
+    "osm_type_and_id",
+    "amenity",
+    "longitude",
+    "latitude"
+   ],
+   "rows": 911,
+   "use": "published (mapped cafés/restaurants per snapshot)"
+  },
+  {
+   "group": "audit",
+   "name": "vmvt-api-subjektas",
+   "url": "https://get.data.gov.lt/datasets/gov/vmvt/maisto_tvarkymo_subjektai/Subjektas/:format/csv",
+   "method": "seeded from the audit probe download of the same URL",
+   "form": null,
+   "licence": "CC BY 4.0",
+   "licence_source": "https://data.gov.lt/datasets/802/resource/7756 (VMVT food business register, publisher VMVT; distribution description points to https://vmvt.lt/opendata/mtsr/)",
+   "retrieved": "2026-12-02T15:47:21+00:00",
+   "bytes": 71730572,
+   "sha256": "ee32001bb4c8411429a1723c83a83d67ba205b8e0e8d0a8ac94e606b547b1f0c",
+   "cache": "data/raw/register/vmvt-api-subjektas.gz",
+   "cache_kind": "redacted projection (no operator names or company codes)",
+   "use": "audit only"
+  },
+  {
+   "group": "audit",
+   "name": "mtsr-56.10.0.R",
+   "url": "https://vmvt.lt/opendata/mtsr/index.php",
+   "method": "POST",
+   "form": {
+    "EVR_ID": "20800000000000000109",
+    "SV_KODAS": "",
+    "SV_PAVADINIMAS": "",
+    "MT_PAVADINIMAS": "",
+    "MT_ADRESAS": "Vilniaus m. sav.",
+    "Submit": "Ieškoti"
+   },
+   "licence": "CC BY 4.0",
+   "licence_source": "https://data.gov.lt/datasets/802/resource/7756 (VMVT food business register, publisher VMVT; distribution description points to https://vmvt.lt/opendata/mtsr/)",
+   "retrieved": "2026-12-02T16:08:56+00:00",
+   "bytes": 107959,
+   "sha256": "5981856b0d874705952e7910a93adf12127ae84540cc86f4378bc7707914dd96",
+   "cache": "data/raw/register/mtsr-56.10.0.R.gz",
+   "cache_kind": "redacted projection (no operator names or company codes)",
+   "use": "audit + published as aggregate counts"
+  },
+  {
+   "group": "audit",
+   "name": "mtsr-56.10.0.K",
+   "url": "https://vmvt.lt/opendata/mtsr/index.php",
+   "method": "POST",
+   "form": {
+    "EVR_ID": "20800000000000000131",
+    "SV_KODAS": "",
+    "SV_PAVADINIMAS": "",
+    "MT_PAVADINIMAS": "",
+    "MT_ADRESAS": "Vilniaus m. sav.",
+    "Submit": "Ieškoti"
+   },
+   "licence": "CC BY 4.0",
+   "licence_source": "https://data.gov.lt/datasets/802/resource/7756 (VMVT food business register, publisher VMVT; distribution description points to https://vmvt.lt/opendata/mtsr/)",
+   "retrieved": "2026-12-02T16:09:00+00:00",
+   "bytes": 211233,
+   "sha256": "52f836400a4e1a8b9d94abbb4d82744fa56b272e9de31d8733e8bf962d61bc7b",
+   "cache": "data/raw/register/mtsr-56.10.0.K.gz",
+   "cache_kind": "redacted projection (no operator names or company codes)",
+   "use": "audit + published as aggregate counts"
+  },
+  {
+   "group": "audit",
+   "name": "mtsr-56.10.0.KR",
+   "url": "https://vmvt.lt/opendata/mtsr/index.php",
+   "method": "POST",
+   "form": {
+    "EVR_ID": "20800000000000000288",
+    "SV_KODAS": "",
+    "SV_PAVADINIMAS": "",
+    "MT_PAVADINIMAS": "",
+    "MT_ADRESAS": "Vilniaus m. sav.",
+    "Submit": "Ieškoti"
+   },
+   "licence": "CC BY 4.0",
+   "licence_source": "https://data.gov.lt/datasets/802/resource/7756 (VMVT food business register, publisher VMVT; distribution description points to https://vmvt.lt/opendata/mtsr/)",
+   "retrieved": "2026-12-02T16:09:07+00:00",
+   "bytes": 739916,
+   "sha256": "03c0363dee2ea2331d6f8ae046813847d3ec632a04c3ef1bac1518ad1da60111",
+   "cache": "data/raw/register/mtsr-56.10.0.KR.gz",
+   "cache_kind": "redacted projection (no operator names or company codes)",
+   "use": "audit + published as aggregate counts"
+  },
+  {
+   "group": "audit",
+   "name": "mtsr-56.0.0.SK",
+   "url": "https://vmvt.lt/opendata/mtsr/index.php",
+   "method": "POST",
+   "form": {
+    "EVR_ID": "20800000000000000133",
+    "SV_KODAS": "",
+    "SV_PAVADINIMAS": "",
+    "MT_PAVADINIMAS": "",
+    "MT_ADRESAS": "Vilniaus m. sav.",
+    "Submit": "Ieškoti"
+   },
+   "licence": "CC BY 4.0",
+   "licence_source": "https://data.gov.lt/datasets/802/resource/7756 (VMVT food business register, publisher VMVT; distribution description points to https://vmvt.lt/opendata/mtsr/)",
+   "retrieved": "2026-12-02T16:09:10+00:00",
+   "bytes": 40168,
+   "sha256": "800d070834b60dc467f369163a3aa00647017e7408242c5d64f546ef07f23836",
+   "cache": "data/raw/register/mtsr-56.0.0.SK.gz",
+   "cache_kind": "redacted projection (no operator names or company codes)",
+   "use": "audit + published as aggregate counts"
+  },
+  {
+   "group": "audit",
+   "name": "fis-fis_2017",
+   "url": "https://web.archive.org/web/20170721225137id_/http://vmvt.lt:80/opendata/fis.xml",
+   "method": "seeded from the audit probe download of the same URL",
+   "form": null,
+   "licence": "CC BY 4.0",
+   "licence_source": "https://data.gov.lt/datasets/802/resource/7756 (VMVT food business register, publisher VMVT; distribution description points to https://vmvt.lt/opendata/mtsr/)",
+   "retrieved": "2026-12-02T15:55:48+00:00",
+   "bytes": 2954291,
+   "sha256": "7e64edac699632d8bc549f5bb5ad04a63fda9799f22333a5190b01ec8f6e24d0",
+   "cache": "data/raw/register/fis-fis_2017.gz",
+   "cache_kind": "redacted projection (no operator names or company codes)",
+   "use": "audit + published as aggregate counts"
+  },
+  {
+   "group": "audit",
+   "name": "fis-fis_current",
+   "url": "https://vmvt.lt/opendata/fis.xml",
+   "method": "seeded from the audit probe download of the same URL",
+   "form": null,
+   "licence": "CC BY 4.0",
+   "licence_source": "https://data.gov.lt/datasets/802/resource/7756 (VMVT food business register, publisher VMVT; distribution description points to https://vmvt.lt/opendata/mtsr/)",
+   "retrieved": "2026-12-02T15:55:51+00:00",
+   "bytes": 3115116,
+   "sha256": "6e22aaf3be085e7dfcddc2049a105ada24f67abfa26268344c8aa864361fbf8a",
+   "cache": "data/raw/register/fis-fis_current.gz",
+   "cache_kind": "redacted projection (no operator names or company codes)",
+   "use": "audit + published as aggregate counts"
+  },
+  {
+   "group": "audit",
+   "name": "amtsr-probe",
+   "url": "https://vmvt.lt/opendata/amtsr/index.php",
+   "method": "POST",
+   "form": {
+    "EVR_ID": "20800000000000000109",
+    "SV_KODAS": "",
+    "SV_PAVADINIMAS": "",
+    "MT_PAVADINIMAS": "",
+    "MT_ADRESAS": "Vilnius",
+    "Submit": "Ieškoti"
+   },
+   "licence": "CC BY 4.0",
+   "licence_source": "https://data.gov.lt/datasets/802/resource/7756 (VMVT food business register, publisher VMVT; distribution description points to https://vmvt.lt/opendata/mtsr/)",
+   "retrieved": "2026-12-02T16:09:14+00:00",
+   "bytes": 27277,
+   "sha256": "4883ed4e34a2f6f75d1a740a3851499b094aab4b12271ca3db19ca08a21f571d",
+   "cache": "data/raw/register/amtsr-probe.gz",
+   "cache_kind": "original response",
+   "use": "audit only (no data returned)"
+  },
+  {
+   "group": "audit",
+   "name": "lis-licencijos",
+   "url": "https://www.registrucentras.lt/aduomenys/?byla=LIS_licencijos.csv",
+   "method": "seeded from the audit probe download of the same URL",
+   "form": null,
+   "licence": "CC BY 4.0",
+   "licence_source": "https://data.gov.lt/datasets/1697/ (Registrų centras, LIS licences)",
+   "retrieved": "2026-12-02T15:53:18+00:00",
+   "bytes": 28407673,
+   "sha256": "d302c4ae437ad4c8ec09849ea309be9a13f8a7fdd701f345f5dd957e4b5140b9",
+   "cache": "data/raw/register/lis-licencijos.gz",
+   "cache_kind": "redacted projection (no operator names or company codes)",
+   "use": "audit only"
+  },
+  {
+   "group": "audit",
+   "name": "vilnius-gh-alcohol_licenses_2019",
+   "url": "https://raw.githubusercontent.com/vilnius/licenses-and-permits/8983f6c6257682622c8a1c82fb1e87a146ff07e1/alcohol_licenses_2019.csv",
+   "method": "GET",
+   "form": null,
+   "licence": "No licence file in the repository (GitHub: 'Other'); published openly by Vilnius City Municipality. Treated as reusable public-sector information under the municipality's reuse conditions; only aggregates published.",
+   "licence_source": "https://github.com/vilnius/licenses-and-permits ; reuse conditions: https://www.arcgis.com/home/item.html?id=2fe2f059a0d140ffa228ae9605e75d73",
+   "retrieved": "2026-12-02T16:22:48+00:00",
+   "bytes": 2646951,
+   "sha256": "55ccc90cc0b806c33c112b2b6d96f8c7542616bdd4d8a5528ec632d4cebc70d2",
+   "cache": "data/raw/register/vilnius-gh-alcohol_licenses_2019.gz",
+   "cache_kind": "redacted projection (no operator names or company codes)",
+   "use": "retrospective gate + backtest (aggregate results only)"
+  },
+  {
+   "group": "audit",
+   "name": "vilnius-gh-alcohol_licenses",
+   "url": "https://raw.githubusercontent.com/vilnius/licenses-and-permits/f47cb26beb3c0f4d8ca20a3c91a08b54b2c5c8fa/alcohol_licenses.csv",
+   "method": "GET",
+   "form": null,
+   "licence": "No licence file in the repository (GitHub: 'Other'); published openly by Vilnius City Municipality. Treated as reusable public-sector information under the municipality's reuse conditions; only aggregates published.",
+   "licence_source": "https://github.com/vilnius/licenses-and-permits ; reuse conditions: https://www.arcgis.com/home/item.html?id=2fe2f059a0d140ffa228ae9605e75d73",
+   "retrieved": "2026-12-02T16:22:52+00:00",
+   "bytes": 1107450,
+   "sha256": "fb2a0abc72ca59d5cf39bc0a653ce2fb7a2a5d98a67907f4f24e8f7a947f6922",
+   "cache": "data/raw/register/vilnius-gh-alcohol_licenses.gz",
+   "cache_kind": "redacted projection (no operator names or company codes)",
+   "use": "retrospective gate + backtest (aggregate results only)"
+  },
+  {
+   "group": "audit",
+   "name": "Vilnius address points (geocoder)",
+   "url": "https://zemelapiai.vplanas.lt/arcgis/rest/services/Open_Data/Adresiniai_taskai_OD/MapServer/0/query",
+   "licence": "Vilnius City Municipality reuse conditions (publish/adapt/redistribute allowed; credit the source; no distortion or advertising)",
+   "licence_source": "https://www.arcgis.com/home/item.html?id=2fe2f059a0d140ffa228ae9605e75d73",
+   "retrieved": "2026-12-02T16:08:52+00:00",
+   "requests": 43,
+   "bytes": 15172107,
+   "sha256_of_page_hashes": "626dd9204bd42a06a8af6b9c0332447dfca1f9fe3430b9f71d9e9c1a8a2dc16a",
+   "use": "geocoding register addresses (not published)"
+  },
+  {
+   "group": "context (probed, not used)",
+   "name": "judu_stops",
+   "url": "https://get.data.gov.lt/datasets/gov/sp/keleiviu_srautai/Stotele/:format/json?limit(20)",
+   "provider": "SĮ Susisiekimo paslaugos via Valstybės duomenų agentūra",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-02T14:27:51+00:00",
+   "bytes": 14165,
+   "sha256": "3928443db0139b255fb457e5fb97a4f2a6b710412188542197b6f011ff4f652e",
+   "schema": [
+    "_type",
+    "_id",
+    "_revision",
+    "_base",
+    "keliones_stoteles_id",
+    "reiso_id",
+    "stoteles_seka",
+    "stoteles_id",
+    "pavadinimas",
+    "koord_id",
+    "geometrija_wkt",
+    "atvykimo_laikas",
+    "atvykimo_velavimas_s",
+    "isvykimo_laikas",
+    "isvykimo_velavimas_s",
+    "keliones_trukme_s",
+    "stovejimo_trukme_s",
+    "ilipusiu_sk",
+    "islipusiu_sk",
+    "keleiviu_sk",
+    "ilipusiu_sk_perskaiciuotas",
+    "islipusiu_sk_perskaiciuotas",
+    "keleiviu_sk_perskaiciuotas",
+    "transporto_sustojimas"
+   ],
+   "use": "candidate only"
+  },
+  {
+   "group": "context (probed, not used)",
+   "name": "judu_journeys",
+   "url": "https://get.data.gov.lt/datasets/gov/sp/keleiviu_srautai/Kelione/:format/json?limit(20)",
+   "provider": "SĮ Susisiekimo paslaugos via Valstybės duomenų agentūra",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-02T14:27:51+00:00",
+   "bytes": 9012,
+   "sha256": "a09ac04f2fa81f1594958b570ddf70fe71a328432e8d557314893a4df82c3a1d",
+   "schema": [
+    "_type",
+    "_id",
+    "_revision",
+    "_base",
+    "reiso_id",
+    "data",
+    "keliones_pradzia",
+    "keliones_pabaiga",
+    "pamainos_id",
+    "pamainos_pav",
+    "tvarkarascio_id",
+    "tvarkarascio_pav",
+    "stoteliu_sk",
+    "tp_id"
+   ],
+   "use": "candidate only"
+  },
+  {
+   "group": "context (probed, not used)",
+   "name": "census_2021",
+   "url": "https://services-eu1.arcgis.com/rHAjZpbf6qHK8UCL/ArcGIS/rest/services/grid100/FeatureServer/0/query?where=1%3D1&geometry=25.26%2C54.67%2C25.32%2C54.71&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=GRID_ID%2CGYV_PAV%2CPOP&returnGeometry=true&outSR=4326&orderByFields=OBJECTID&resultRecordCount=20&f=json",
+   "provider": "Lietuvos statistikos departamentas",
+   "licence": "CC BY 4.0",
+   "retrieved": "2026-12-02T14:27:51+00:00",
+   "bytes": 6511,
+   "sha256": "fc391e9c52eca56d168d72ab88e9e12574cbe741461e93c54423d38c14420bb1",
+   "schema": [
+    "GRID_ID",
+    "GYV_PAV",
+    "POP"
+   ],
+   "use": "candidate only"
+  },
+  {
+   "group": "context (probed, not used)",
+   "name": "permits_all",
+   "url": "https://www.geoportal.lt/mapproxy/rest/services/infostatyba_duomenys/MapServer/0/query?where=1%3D1&geometry=25.26%2C54.67%2C25.32%2C54.71&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=object_id%2Cdokumento_reg_data%2Ciraso_data%2Cdok_statusas%2Cdok_tipo_kodas%2Cdokumento_kategorija&returnGeometry=true&outSR=4326&orderByFields=object_id&resultRecordCount=20&f=json",
+   "provider": "Statybos sektoriaus vystymo agentūra / InfoStatyba",
+   "licence": "Public map query. No explicit redistribution licence verified for this service.",
+   "retrieved": "2026-12-02T14:27:52+00:00",
+   "bytes": 6235,
+   "sha256": "24820b3b5e3137a333a646bd89fd2af64ef5f91b232b929a6b5af69fde55fb3f",
+   "schema": [
+    "object_id",
+    "dokumento_reg_data",
+    "iraso_data",
+    "dok_statusas",
+    "dok_tipo_kodas",
+    "dokumento_kategorija"
+   ],
+   "use": "candidate only"
+  },
+  {
+   "group": "context (probed, not used)",
+   "name": "permits_dated",
+   "url": "https://www.geoportal.lt/mapproxy/rest/services/infostatyba_duomenys/MapServer/0/query?where=dokumento_reg_data+IS+NOT+NULL&geometry=25.26%2C54.67%2C25.32%2C54.71&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=object_id%2Cdokumento_reg_data%2Ciraso_data%2Cdok_statusas%2Cdok_tipo_kodas%2Cdokumento_kategorija&returnGeometry=true&outSR=4326&orderByFields=object_id&resultRecordCount=20&f=json",
+   "provider": "Statybos sektoriaus vystymo agentūra / InfoStatyba",
+   "licence": "Public map query. No explicit redistribution licence verified for this service.",
+   "retrieved": "2026-12-02T14:27:52+00:00",
+   "bytes": 6526,
+   "sha256": "40c89b409f7fd91bb2c52e7072969db043a04d985f49c18471a360da4c331f60",
+   "schema": [
+    "object_id",
+    "dokumento_reg_data",
+    "iraso_data",
+    "dok_statusas",
+    "dok_tipo_kodas",
+    "dokumento_kategorija"
+   ],
+   "use": "candidate only"
+  },
+  {
+   "group": "context (probed, not used)",
+   "name": "permit_summary",
+   "url": "https://www.geoportal.lt/mapproxy/rest/services/infostatyba_duomenys/MapServer/0/query?geometry=25.26%2C54.67%2C25.32%2C54.71&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22object_id%22%2C+%22outStatisticFieldName%22%3A+%22all_rows%22%7D%2C+%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22dokumento_reg_data%22%2C+%22outStatisticFieldName%22%3A+%22dated_rows%22%7D%2C+%7B%22statisticType%22%3A+%22min%22%2C+%22onStatisticField%22%3A+%22dokumento_reg_data%22%2C+%22outStatisticFieldName%22%3A+%22min_doc%22%7D%2C+%7B%22statisticType%22%3A+%22max%22%2C+%22onStatisticField%22%3A+%22dokumento_reg_data%22%2C+%22outStatisticFieldName%22%3A+%22max_doc%22%7D%5D&f=json",
+   "provider": "Statybos sektoriaus vystymo agentūra / InfoStatyba",
+   "licence": "Public map query. No explicit redistribution licence verified for this service.",
+   "retrieved": "2026-12-02T14:27:53+00:00",
+   "bytes": 557,
+   "sha256": "7f455e7cf9f1d9531f0108dedf3cfb91373b4512c8e81086f0c5b40c6517b4f5",
+   "schema": null,
+   "use": "candidate only"
+  },
+  {
+   "group": "context (probed, not used)",
+   "name": "roads",
+   "url": "https://www.geoportal.lt/arcgis/rest/services/NZT/GRPK/MapServer/11/query?where=1%3D1&geometry=25.26%2C54.67%2C25.32%2C54.71&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=OBJECTID%2CGKODAS%2CKATEGOR%2CSuk_DATA%2CRed_DATA&returnGeometry=true&outSR=4326&orderByFields=OBJECTID&resultRecordCount=20&f=json",
+   "provider": "GRPK / Lietuvos Respublikos aplinkos ministerija",
+   "licence": "Viewer query only. CC BY 4.0 is explicit for the separate GRPK open subset.",
+   "retrieved": "2026-12-02T14:27:53+00:00",
+   "bytes": 6884,
+   "sha256": "48e0a5aa081979ec9db1d79dbe3d83f9bfb26e911c58947bf1aa05459fcf2f1b",
+   "schema": [
+    "OBJECTID",
+    "GKODAS",
+    "KATEGOR",
+    "Suk_DATA",
+    "Red_DATA"
+   ],
+   "use": "candidate only"
+  },
+  {
+   "group": "context (probed, not used)",
+   "name": "buildings",
+   "url": "https://www.geoportal.lt/arcgis/rest/services/NZT/GRPK/MapServer/22/query?where=1%3D1&geometry=25.26%2C54.67%2C25.32%2C54.71&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=OBJECTID%2CGKODAS%2CPASK%2CSuk_DATA%2CRed_DATA&returnGeometry=true&outSR=4326&orderByFields=OBJECTID&resultRecordCount=20&f=json",
+   "provider": "GRPK / Lietuvos Respublikos aplinkos ministerija",
+   "licence": "Viewer query only. CC BY 4.0 is explicit for the separate GRPK open subset.",
+   "retrieved": "2026-12-02T14:27:54+00:00",
+   "bytes": 9187,
+   "sha256": "8c33d14c50c4599d92ff56e61c61379ee789e87d21746df0d9708b614bc613f2",
+   "schema": [
+    "OBJECTID",
+    "GKODAS",
+    "PASK",
+    "Suk_DATA",
+    "Red_DATA"
+   ],
+   "use": "candidate only"
+  }
+ ],
+ "published_files": [
+  {
+   "path": "web/public/data/atlas.json",
+   "bytes": 688504,
+   "sha256": "c341799ad06a1890516a48f76d6a0ed7f55535355c85065efa0c51ab43010d56"
+  },
+  {
+   "path": "web/public/data/context.geojson",
+   "bytes": 10313442,
+   "sha256": "d7a2a253c67136d6c5aae0b69a44d018f4d81e298137f410a9d07d81ec089ee2"
+  },
+  {
+   "path": "web/public/data/districts.geojson",
+   "bytes": 222143,
+   "sha256": "7b1eb07bf7215681ed7d6403c465cb7a4f10224fcfac8758d60f27ccb5243d3b"
+  },
+  {
+   "path": "web/public/data/grid.geojson",
+   "bytes": 578070,
+   "sha256": "637e80beff8f998a2b7372963300e5531b6ba56030ee1e7a035e73390feea487"
+  },
+  {
+   "path": "web/public/data/insights.json",
+   "bytes": 85910,
+   "sha256": "f779c5745267224f6803075a4c2f4006af4615f4410b791d3386af6bcd2d4dae"
+  },
+  {
+   "path": "web/public/data/model.json",
+   "bytes": 531,
+   "sha256": "9bd39f7e09032db59e7861d823261b3408e8c6795a835ee9a0cfee1b94a62fe6"
+  },
+  {
+   "path": "web/public/data/register.json",
+   "bytes": 10024,
+   "sha256": "05c20aebd9bee8c847fdb9fa0452475370520995b8edeff7c4da605b257c4276"
+  },
+  {
+   "path": "web/public/data/status.json",
+   "bytes": 1973,
+   "sha256": "fb053284a0a6dbdca1efd1e81262b3303b4a133252ec91f8f44baeb2ec7421e6"
+  }
+ ],
+ "model_artefacts": [
+  {
+   "path": "models/retrospective/README.md",
+   "bytes": 151,
+   "sha256": "ff8565db8ec428b317e3ab3671e82cbf37b49a8a09ec44d385ef73b6ebd26028"
+  },
+  {
+   "path": "models/retrospective/catboost_poisson.cbm",
+   "bytes": 576416,
+   "sha256": "c60e7159e8f0558d1b534e91ce11bee9f873bc84f134ba74f2c5a307ef3816e5"
+  },
+  {
+   "path": "models/retrospective/lightgbm_poisson.txt",
+   "bytes": 370188,
+   "sha256": "9689d61e4d923f3d256e0c3d0ae508bc419d3f781e2718967c1b43e6c83569c5"
+  },
+  {
+   "path": "models/retrospective/poisson_glm.json",
+   "bytes": 1304,
+   "sha256": "17e07dcc488da62e7cfbc5d447a2460501eb65d761b80ed2b6aeb370012e0619"
+  },
+  {
+   "path": "reports/model_evaluation.json",
+   "bytes": 41708,
+   "sha256": "793542a1c5024611011c9abfbd37d9e6b4c9882297df6c40ae4f7e24d93a1f93"
+  },
+  {
+   "path": "reports/model_evaluation.md",
+   "bytes": 10362,
+   "sha256": "6d5d4ba401792848c6db92579922c2c3d4eb08808872af089c3944caaefd972d"
+  },
+  {
+   "path": "data/processed/licence_history.parquet",
+   "bytes": 81721,
+   "sha256": "d90cd5197e18996b037d7683c6bb7146cd1a4b2d7bb25eb1b20795315a3948a7"
+  },
+  {
+   "path": "data/processed/retrospective_test_predictions.parquet",
+   "bytes": 63439,
+   "sha256": "4df66e981608040f2192bde8f1f5a4d36819b4c820c7028e4f0a19c02aeeddc6"
+  }
+ ]
+}

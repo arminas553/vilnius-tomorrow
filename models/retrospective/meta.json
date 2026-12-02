@@ -1,0 +1,45 @@
+{
+ "resolution_m": 500,
+ "features": [
+  "lag3",
+  "lag6",
+  "lag12",
+  "lag24",
+  "rate60",
+  "lic36",
+  "nb_lag12",
+  "nb_lag24",
+  "nb_rate60",
+  "nb_lic36",
+  "dist_centre_km",
+  "area_frac",
+  "city_lag12",
+  "month"
+ ],
+ "categorical": [
+  "district"
+ ],
+ "chosen_params": {
+  "poisson_glm": {
+   "alpha": 0.001
+  },
+  "catboost_poisson": {
+   "depth": 6,
+   "lr": 0.03
+  },
+  "lightgbm_poisson": {
+   "leaves": 7,
+   "n": 400
+  }
+ },
+ "trained_on_asof": [
+  "2005-01-01",
+  "2017-02-01"
+ ],
+ "test_origin": "2018-02-01",
+ "selected_on_validation": "lightgbm_poisson",
+ "best_baseline": "cell_training_mean",
+ "seed": 42,
+ "feature_table": "data/processed/retrospective_features_500m.parquet",
+ "note": "Retrospective artefacts. Not a forecast for today."
+}

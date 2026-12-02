@@ -1,0 +1,31 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.next/
+web/out/
+data/raw/
+.env*
+*.tsbuildinfo
+.claude/settings.local.json
+logs/
+
+# Local credentials and tool state
+.claude/
+.codex/
+.pytest_cache/
+.npmrc
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+*.log
+
+# Local, premises-level licence history; the review uses aggregate outcomes.
+data/processed/licence_history.parquet
+# National name lookup cache; the city-filtered public atlas is included.
+data/processed/snapshots/*.names.json

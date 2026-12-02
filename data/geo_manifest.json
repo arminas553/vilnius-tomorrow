@@ -1,0 +1,136 @@
+{
+  "version": "lt-ar-202510-osm-261201-grid500-v1",
+  "sources": [
+    {
+      "name": "districts",
+      "provider": "VĮ Registrų centras, Lietuvos Respublikos adresų registras",
+      "url": "https://get.data.gov.lt/datasets/gov/rc/ar/graseniunija/GraSeniunija?savivaldybe.sav_kodas=13&sort(sen_kodas)",
+      "catalogue": "https://data.gov.lt/datasets/1346/",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-02",
+      "formation_dates": [
+        "2025-10-03"
+      ],
+      "rows": 21,
+      "fields": [
+        "_type",
+        "_id",
+        "_revision",
+        "_base",
+        "pavadinimas",
+        "sen_kodas",
+        "sen_plotas",
+        "sen_r",
+        "savivaldybe",
+        "formavimo_data",
+        "seniunijos"
+      ],
+      "geometry_field": "seniunijos",
+      "source_crs": "EPSG:3346 (WKT northing, easting)",
+      "cache": "data/snapshots/geography/districts.json.gz",
+      "cache_sha256": "272e2145c9042c0db3feee026694bb644ae3c9f4cd58270cc5faca79947fce1d",
+      "uncompressed_sha256": "c3dd7170199f5d780a80a4a9df8a489d1a89d6bc42296e9da80795d5f44daaa5"
+    },
+    {
+      "name": "municipality",
+      "provider": "VĮ Registrų centras, Lietuvos Respublikos adresų registras",
+      "url": "https://get.data.gov.lt/datasets/gov/rc/ar/grasavivaldybe/GraSavivaldybe?sav_kodas=13",
+      "catalogue": "https://data.gov.lt/datasets/1345/",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved": "2026-12-02",
+      "formation_dates": [
+        "2025-10-21"
+      ],
+      "rows": 1,
+      "fields": [
+        "_type",
+        "_id",
+        "_revision",
+        "_base",
+        "pavadinimas",
+        "sav_kodas",
+        "sav_plotas",
+        "sav_r",
+        "apskritis",
+        "formavimo_data",
+        "savivaldybes"
+      ],
+      "geometry_field": "savivaldybes",
+      "source_crs": "EPSG:3346 (WKT northing, easting)",
+      "cache": "data/snapshots/geography/municipality.json.gz",
+      "cache_sha256": "e505a1b9b505f1772b44e18c5215935ce20e18c083bc04fd70bf3e8ebffb5b07",
+      "uncompressed_sha256": "72587f81aa43038f9b3fb3738b267c5b6150c22e1b97d8c9173a360757fe4bd3"
+    },
+    {
+      "name": "OpenStreetMap cartographic context",
+      "provider": "OpenStreetMap contributors via Geofabrik",
+      "url": "https://download.geofabrik.de/europe/lithuania/lithuania-261201.osm.pbf",
+      "catalogue": "https://download.geofabrik.de/europe/lithuania.html",
+      "retrieved": "2026-12-02",
+      "snapshot_timestamp": "2026-12-01T20:58:13Z",
+      "licence": "ODbL 1.0",
+      "licence_url": "https://www.openstreetmap.org/copyright",
+      "cache": "data/raw/lithuania-261201.osm.pbf",
+      "sha256": "d8f8812aa9e0e5b52a1b68d8a4274052e6afeaaa6d7d1b3d80483d082571a8b5",
+      "bytes": 224635107,
+      "schema": "OSM PBF nodes with WGS84 positions, ways with node references, relations with members and tags",
+      "invalid_source_geometries_skipped": 0
+    }
+  ],
+  "outputs": {
+    "grid": {
+      "path": "web/public/data/grid.geojson",
+      "sha256": "637e80beff8f998a2b7372963300e5531b6ba56030ee1e7a035e73390feea487",
+      "features": 1812,
+      "bytes": 578070,
+      "crs": "WGS84",
+      "schema": [
+        "area_m2",
+        "id"
+      ]
+    },
+    "districts": {
+      "path": "web/public/data/districts.geojson",
+      "sha256": "7b1eb07bf7215681ed7d6403c465cb7a4f10224fcfac8758d60f27ccb5243d3b",
+      "features": 21,
+      "bytes": 222143,
+      "crs": "WGS84",
+      "schema": [
+        "area_km2",
+        "bbox",
+        "center",
+        "id",
+        "name",
+        "official_name"
+      ]
+    },
+    "context": {
+      "path": "web/public/data/context.geojson",
+      "sha256": "d7a2a253c67136d6c5aae0b69a44d018f4d81e298137f410a9d07d81ec089ee2",
+      "features": 34959,
+      "bytes": 10313442,
+      "crs": "WGS84",
+      "schema": [
+        "kind",
+        "name"
+      ],
+      "by_kind": {
+        "building": 15415,
+        "green": 2091,
+        "river": 1377,
+        "road": 5099,
+        "street": 10743,
+        "water": 234
+      }
+    }
+  },
+  "municipal_area_m2": 400447074.3981162,
+  "municipal_bounds_wgs84": [
+    25.024598192137542,
+    54.56889261246522,
+    25.481459570030655,
+    54.8323225905496
+  ]
+}

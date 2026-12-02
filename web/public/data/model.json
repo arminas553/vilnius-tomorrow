@@ -1,0 +1,23 @@
+{
+ "test_window": "2018-02-01 to 2019-01-31",
+ "resolution_m": 500,
+ "events": 64,
+ "best_baseline": "cell_training_mean",
+ "model": "lightgbm_poisson",
+ "mae": {
+  "cell_training_mean": 0.03614412289455381,
+  "lightgbm_poisson": 0.03626634151424221
+ },
+ "relative_mae_improvement": -0.0033814244170473694,
+ "bootstrap_p05_p95": [
+  -0.05864356675062543,
+  0.06284468942173498
+ ],
+ "precision_at_k": {
+  "cell_training_mean": 0.45,
+  "lightgbm_poisson": 0.5,
+  "k": 40
+ },
+ "passes_heuristic": false,
+ "forecast_released": false
+}

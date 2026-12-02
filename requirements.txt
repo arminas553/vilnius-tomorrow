@@ -1,0 +1,16 @@
+# Python 3.12. Pinned versions used to produce the committed outputs.
+# Install: uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python -r requirements.txt
+numpy==2.3.5
+osmium==4.2.0
+pandas==3.1.2
+pyarrow==26.0.1
+pyproj==3.7.2
+pytest==9.2.0
+requests==2.34.2
+shapely==2.1.2
+# Retrospective modelling (ml/train.py). No current forecast is produced: the current-forecast data gate FAILED.
+# LightGBM on macOS needs the OpenMP runtime (`brew install libomp`); ml/train.py skips LightGBM if it cannot load.
+catboost==1.2.10
+lightgbm==4.7.0
+scikit-learn==1.8.0
+scipy==1.18.1

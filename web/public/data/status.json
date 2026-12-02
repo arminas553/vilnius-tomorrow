@@ -1,0 +1,25 @@
+{
+ "generated": "2026-12-02",
+ "audit": {
+  "gate": "FAIL",
+  "decided": "2026-12-02",
+  "summary": "No lawful public source gives a reasonably complete, consistently defined, geolocated history of new café and restaurant registrations in Vilnius. Training a forecast would mean learning from survivorship-biased re-registration dates, so no current forecast is published and the Future view is disabled. A separate retrospective test on the 1997–2019 licence history is described in the methodology.",
+  "reasons": [
+   "The official VMVT register is published as an active-only list: closed premises disappear and the archive returns no data.",
+   "Records churn: only 29% of registrations listed in 2018-05 are still listed with the same address and date, even though 80% of those buildings still host a café or restaurant, so dates reflect re-registration, not openings.",
+   "Its only date is the current certificate/order date, which resets on re-registration or operator change, and the activity codes changed in 2019–2020.",
+   "Alcohol-licence and company registers have dates but no premises locations; the open API copy of the VMVT register has no addresses."
+  ],
+  "retrospective": {
+   "gate": "PASS",
+   "source": "City of Vilnius alcohol-licence register (GitHub), 1997 to 2019-02-18",
+   "target": "New licensed café/restaurant premises per 500 m square in the next 12 months (licence registrations, not openings)",
+   "use": "Retrospective backtest only (test window 2018-02 to 2019-01); no forecast is published because the data end in 2019/2020."
+  }
+ },
+ "model": {
+  "state": "retrospective_only",
+  "summary": "A retrospective test on the 2005–2019 licence history (500 m squares, test year 2018-02 to 2019-01) did not credibly beat the best simple baseline (-0.3% MAE; block-bootstrap 90% range -6% to +6%). It cannot be applied to today because the addressed licence data end in 2019, so no forecast is published."
+ },
+ "forecast": null
+}

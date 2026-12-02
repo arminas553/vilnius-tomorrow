@@ -1,0 +1,295 @@
+{
+ "snapshots": [
+  "2014-01-01",
+  "2015-01-01",
+  "2016-01-01",
+  "2017-01-01",
+  "2018-01-01",
+  "2019-01-01",
+  "2020-01-01",
+  "2021-01-01",
+  "2022-01-01",
+  "2023-01-01",
+  "2024-01-01",
+  "2025-01-01",
+  "2026-01-01",
+  "2026-12-01"
+ ],
+ "base": "2016-01-01",
+ "latest": "2026-12-01",
+ "city_total": {
+  "2014-01-01": 346,
+  "2015-01-01": 424,
+  "2016-01-01": 467,
+  "2017-01-01": 536,
+  "2018-01-01": 594,
+  "2019-01-01": 633,
+  "2020-01-01": 682,
+  "2021-01-01": 702,
+  "2022-01-01": 732,
+  "2023-01-01": 766,
+  "2024-01-01": 742,
+  "2025-01-01": 754,
+  "2026-01-01": 795,
+  "2026-12-01": 839
+ },
+ "city_cafe_latest": 295,
+ "city_restaurant_latest": 544,
+ "district_gain_since_base": {
+  "Senamiestis": 126,
+  "Naujamiestis": 66,
+  "Šnipiškės": 34,
+  "Žirmūnai": 34,
+  "Verkiai": 17,
+  "Žvėrynas": 17,
+  "Antakalnis": 17,
+  "Fabijoniškės": 8,
+  "Vilkpėdė": 8,
+  "Naujoji Vilnia": 7,
+  "Lazdynai": 7,
+  "Naujininkai": 7,
+  "Pilaitė": 5,
+  "Paneriai": 5,
+  "Šeškinė": 4,
+  "Pašilaičiai": 3,
+  "Viršuliškės": 3,
+  "Justiniškės": 2,
+  "Karoliniškės": 1,
+  "Grigiškės": 1,
+  "Rasos": 0
+ },
+ "district_latest": {
+  "Šnipiškės": 71,
+  "Verkiai": 31,
+  "Naujoji Vilnia": 16,
+  "Naujamiestis": 170,
+  "Žirmūnai": 67,
+  "Fabijoniškės": 18,
+  "Senamiestis": 284,
+  "Lazdynai": 14,
+  "Žvėrynas": 34,
+  "Šeškinė": 16,
+  "Pašilaičiai": 12,
+  "Antakalnis": 37,
+  "Rasos": 2,
+  "Vilkpėdė": 15,
+  "Karoliniškės": 5,
+  "Naujininkai": 17,
+  "Pilaitė": 9,
+  "Paneriai": 12,
+  "Viršuliškės": 6,
+  "Justiniškės": 2,
+  "Grigiškės": 1
+ },
+ "hook": {
+  "id": "1306",
+  "name": "Naujamiestis",
+  "series": [
+   84,
+   93,
+   104,
+   126,
+   133,
+   141,
+   151,
+   153,
+   153,
+   152,
+   143,
+   151,
+   164,
+   170
+  ],
+  "register": [
+   192,
+   208,
+   290
+  ],
+  "top_cells": [
+   {
+    "cell": "E582500N6060000",
+    "district": "1306",
+    "from": 6,
+    "to": 17,
+    "gain": 11
+   },
+   {
+    "cell": "E581500N6060500",
+    "district": "1306",
+    "from": 8,
+    "to": 18,
+    "gain": 10
+   }
+  ]
+ },
+ "hotspots_since_base": [
+  {
+   "cell": "E582500N6061500",
+   "district": "1314",
+   "from": 28,
+   "to": 44,
+   "gain": 16
+  },
+  {
+   "cell": "E582000N6061000",
+   "district": "1314",
+   "from": 10,
+   "to": 25,
+   "gain": 15
+  },
+  {
+   "cell": "E582500N6060500",
+   "district": "1314",
+   "from": 11,
+   "to": 25,
+   "gain": 14
+  },
+  {
+   "cell": "E582500N6061000",
+   "district": "1314",
+   "from": 33,
+   "to": 46,
+   "gain": 13
+  },
+  {
+   "cell": "E583500N6061000",
+   "district": "1314",
+   "from": 7,
+   "to": 20,
+   "gain": 13
+  },
+  {
+   "cell": "E582500N6060000",
+   "district": "1306",
+   "from": 6,
+   "to": 17,
+   "gain": 11
+  },
+  {
+   "cell": "E583000N6062500",
+   "district": "1319",
+   "from": 0,
+   "to": 11,
+   "gain": 11
+  },
+  {
+   "cell": "E581500N6060500",
+   "district": "1306",
+   "from": 8,
+   "to": 18,
+   "gain": 10
+  },
+  {
+   "cell": "E584000N6061000",
+   "district": "1314",
+   "from": 0,
+   "to": 10,
+   "gain": 10
+  },
+  {
+   "cell": "E583000N6061500",
+   "district": "1314",
+   "from": 14,
+   "to": 23,
+   "gain": 9
+  }
+ ],
+ "turnover_last": {
+  "continuing": 722,
+  "same_object": 715,
+  "matched_by_position": 7,
+  "added": 73,
+  "removed": 32,
+  "from": "2025-01-01",
+  "to": "2026-01-01"
+ },
+ "turnover_latest": {
+  "continuing": 765,
+  "same_object": 757,
+  "matched_by_position": 8,
+  "added": 74,
+  "removed": 30,
+  "from": "2026-01-01",
+  "to": "2026-12-01"
+ },
+ "register": {
+  "dates": [
+   "2017-07-21",
+   "2018-05-07",
+   "2026-12-02"
+  ],
+  "eligible": [
+   1126,
+   1223,
+   1761
+  ],
+  "geocoded": [
+   1036,
+   1132,
+   1699
+  ],
+  "geocode_rate": [
+   0.9201,
+   0.9256,
+   0.9648
+  ]
+ },
+ "osm_vs_register_latest": {
+  "osm": 839,
+  "register_eligible": 1761
+ },
+ "gate": "FAIL",
+ "survival": {
+  "overall_record_survival": 0.289,
+  "overall_address_survival": 0.804
+ },
+ "audit_geocode_rate_current": 0.9648,
+ "retrospective_model": {
+  "test_origin": "2018-02-01",
+  "events": 64,
+  "rows": 1812,
+  "resolution_m": 500,
+  "selected": {
+   "best_baseline": "cell_training_mean",
+   "model": "lightgbm_poisson"
+  },
+  "mae": {
+   "last_12_months": 0.0369757174392936,
+   "five_year_rate": 0.03399558498896247,
+   "cell_training_mean": 0.03614412289455381,
+   "poisson_glm": 0.03794938469920286,
+   "catboost_poisson": 0.03817468199402501,
+   "lightgbm_poisson": 0.03626634151424221
+  },
+  "precision_at_k": {
+   "last_12_months": 0.425,
+   "five_year_rate": 0.45,
+   "cell_training_mean": 0.45,
+   "poisson_glm": 0.5,
+   "catboost_poisson": 0.5,
+   "lightgbm_poisson": 0.5
+  },
+  "coverage90_event_cells": {
+   "last_12_months": 0.425,
+   "five_year_rate": 0.65,
+   "cell_training_mean": 0.775,
+   "poisson_glm": 0.525,
+   "catboost_poisson": 0.55,
+   "lightgbm_poisson": 0.625
+  },
+  "cells_with_events": 40,
+  "k": 40,
+  "relative_mae_improvement": -0.0033814244170473694,
+  "bootstrap": {
+   "mae_diff_p05": -0.001941205665696005,
+   "mae_diff_p95": 0.0025464147921783445,
+   "rel_improvement_p05": -0.05864356675062543,
+   "rel_improvement_p50": 0.0005249253774291628,
+   "rel_improvement_p95": 0.06284468942173498,
+   "share_better": 0.507,
+   "resamples": 2000
+  },
+  "passes_heuristic": false,
+  "forecast_released": false
+ }
+}
